@@ -1,0 +1,73 @@
+name: "✨ Feature Request"
+description: 새로운 기능 개발 및 요구사항을 등록합니다.
+title: "[Feat] "
+labels: ["feature"]
+
+body:
+  - type: textarea
+    id: summary
+    attributes:
+      label: 기능 개요
+      description: 개발하려는 기능을 간략하게 설명해주세요.
+      placeholder: 사용자 로그인 기능을 구현합니다.
+    validations:
+      required: true
+
+  - type: textarea
+    id: background
+    attributes:
+      label: 개발 목적 및 배경
+      description: 해당 기능이 필요한 이유를 작성해주세요.
+    validations:
+      required: true
+
+  - type: textarea
+    id: requirements
+    attributes:
+      label: 요구사항
+      description: 기능이 충족해야 하는 요구사항을 작성해주세요.
+      placeholder: |
+        - 이메일 및 비밀번호 입력
+        - 로그인 API 연동
+        - 로그인 실패 시 오류 메시지 표시
+    validations:
+      required: true
+
+  - type: textarea
+    id: tasks
+    attributes:
+      label: 작업 목록
+      description: 세부 작업 단위를 작성해주세요.
+      value: |
+        - [ ] 
+        - [ ] 
+        - [ ] 
+    validations:
+      required: true
+
+  - type: textarea
+    id: acceptance-criteria
+    attributes:
+      label: 완료 조건
+      description: 해당 기능의 개발 완료를 판단하는 기준을 작성해주세요.
+    validations:
+      required: true
+
+  - type: dropdown
+    id: priority
+    attributes:
+      label: 우선순위
+      options:
+        - High
+        - Medium
+        - Low
+    validations:
+      required: true
+
+  - type: textarea
+    id: references
+    attributes:
+      label: 참고 자료
+      description: Figma, API 명세서, 관련 Issue 등을 첨부해주세요.
+    validations:
+      required: false
